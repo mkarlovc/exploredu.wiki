@@ -45,7 +45,7 @@ http://95.87.154.208:8888/api/lec/text%20mining
 Returns joined result of keyword search for researchers, projects and videolectures. Includes researchers cllaboration graph and counts of initialized projects over years.
 
 #### Call
-``[GET] http://http://95.87.154.208:8080/api/all/<keyword>``
+``[GET] http://http://95.87.154.208:8888/api/all/<keyword>``
 #### Example
 http://95.87.154.208:8080/api/all/text%20mining
 #### Result
