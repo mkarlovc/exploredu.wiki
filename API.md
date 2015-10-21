@@ -45,7 +45,7 @@ http://95.87.154.208:8888/api/lec/text%20mining
 ```
 
 ### Researcher's keywords search
-Get keywords assigned to researchers
+Get keywords assigned to researchers. The call returns the keyword `keyws` and `freq`. Freq indicates how many times the keywords in the dataset.
 #### Call
 ``[GET] http://http://95.87.154.208:8888/api/rsrkeyws/<keyword>``
 #### Example
