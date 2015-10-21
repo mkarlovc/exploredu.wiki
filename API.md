@@ -1,6 +1,7 @@
 ## Overview
 ExplorEdu offers RESTful API access to integrated Open Educational data.
 The api is available here: http://95.87.154.208:8888/api
+The demo of ExEdu: http://95.87.154.208:8888
 
 ## API index
 * [Researchers search by keywords](#researchers-search-by-keywords)
