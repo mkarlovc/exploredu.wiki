@@ -10,6 +10,7 @@ The demo of ExEdu: http://95.87.154.208:8888
 * [Joint researchers, projects and videolectures search by keywords](#joint-researchers,-projects-and-videolectures-search-by-keyword)
 * [Researchers-keywords-search](#researchers-keywords-search)
 * [Keywords-related-by-researchers](#keywords-related-by-researchers)
+* [Composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword](#composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword)
 
 ## API
 
@@ -68,7 +69,6 @@ http://95.87.154.208:8888/api/keyws/relrsr/machine%20learning
 
 ### Composition of classification of a set of researchers retrieved by a keyword
 Get the composition of classification of a set of researchers retrieved by a keyword
-#### Call
 #### Call
 ``[GET] http://http://95.87.154.208:8888/api/class/relrsr/<keyword>``
 #### Example
