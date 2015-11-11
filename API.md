@@ -9,6 +9,7 @@ The demo of ExEdu: http://95.87.154.208:8888
 * [Videolectures search by keywords](#projects-search-by-keywords)
 * [Joint researchers, projects and videolectures search by keywords](#joint-researchers,-projects-and-videolectures-search-by-keyword)
 * [Researchers-keywords-search](#researchers-keywords-search)
+* [Keywords-autocomplete](#keywords-autocomplete)
 * [Keywords-related-by-researchers](#keywords-related-by-researchers)
 * [Composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword](#composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword)
 
