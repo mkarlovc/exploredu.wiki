@@ -1,8 +1,7 @@
-##### Name
-tblRsr
-##### Path
-##### Description
-##### Attributes
+# tblRsr
+## Path
+## Description
+## Attributes
 * id (string)
 * mstid (string)
 * fname (string)
