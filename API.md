@@ -36,6 +36,18 @@ http://95.87.154.208:8888/api/prj/text%20mining
 ```
 [{"startdate": "1.8.2013", "mstid": "J2-5480", "enddate": "31.7.2016", "name": "Conquering the Curse of Dimensionality by Using Background Knowledge"}, {"startdate": "1.5.2010", "mstid": "J6-3600", "enddate": "30.4.2013", "name": "SLOVENIAN PROVERBS AS CULTURAL HERITAGE: CLASIFICATION AND CORPUS EDITING"}, {"startdate": "1.7.2011", "mstid": "L7-4119", "enddate": "30.6.2014", "name": "Co-authorship networks of slovenian scholars: Theoretical analysis and visualization user interface development"}, {"startdate": "1.5.2011", "mstid": "Z7-4083", "enddate": "31.7.2014", "name": "Language technologies for detecting the author's personal profile"}, {"startdate": "1.7.2014", "mstid": "J6-6842", "enddate": "30.6.2017", "name": "Resources, Tools and Methods for the Research of Nonstandard Internet Slovene"}, {"startdate": "1.8.2013", "mstid": "J5-5552", "enddate": "31.7.2016", "name": "Model for Domain-Specific Trend Prediction based on Semantic Enrichment of Unstructured Patterns"}]
 ```
+
+### Projects search by keywords
+Get projects indexed by keywords, abstract, world and domestic significance.
+#### Call
+``[GET] http://http://95.87.154.208:8888/api/prj/<keyword>``
+#### Example
+http://95.87.154.208:8888/api/org/chemistry
+#### Result
+```
+[{"startdate": "1.8.2013", "mstid": "J2-5480", "enddate": "31.7.2016", "name": "Conquering the Curse of Dimensionality by Using Background Knowledge"}, {"startdate": "1.5.2010", "mstid": "J6-3600", "enddate": "30.4.2013", "name": "SLOVENIAN PROVERBS AS CULTURAL HERITAGE: CLASIFICATION AND CORPUS EDITING"}, {"startdate": "1.7.2011", "mstid": "L7-4119", "enddate": "30.6.2014", "name": "Co-authorship networks of slovenian scholars: Theoretical analysis and visualization user interface development"}, {"startdate": "1.5.2011", "mstid": "Z7-4083", "enddate": "31.7.2014", "name": "Language technologies for detecting the author's personal profile"}, {"startdate": "1.7.2014", "mstid": "J6-6842", "enddate": "30.6.2017", "name": "Resources, Tools and Methods for the Research of Nonstandard Internet Slovene"}, {"startdate": "1.8.2013", "mstid": "J5-5552", "enddate": "31.7.2016", "name": "Model for Domain-Specific Trend Prediction based on Semantic Enrichment of Unstructured Patterns"}]
+```
+
 ### Videolectures search by keywords
 Get videolectures indexed by descriptions.
 #### Call
