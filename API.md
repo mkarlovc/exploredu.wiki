@@ -6,6 +6,7 @@ The demo of ExEdu: http://95.87.154.208:8888
 ## API index
 * [Researchers search by keywords](#researchers-search-by-keywords)
 * [Projects search by keywords](#projects-search-by-keywords)
+* [Organizations search by keywords](#organizations-search-by-keywords)
 * [Videolectures search by keywords](#projects-search-by-keywords)
 * [Joint researchers, projects and videolectures search by keywords](#joint-researchers,-projects-and-videolectures-search-by-keyword)
 * [Researchers-keywords-search](#researchers-keywords-search)
