@@ -15,7 +15,8 @@ The demo of ExEdu: http://95.87.154.208:8888
 * [Composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword](#composition-of-classification-of-a-set-of-researchers-retrieved-by-a-keyword)
 * [Event Registry news](#event-registry-news)
 * [SIO Educational Material](#sio-educationa-material)
-* [Collaboration Network](#collaboration-network)
+* [Collaboration network](#collaboration-network)
+* [Project frequencies](#project-frequencies)
 
 ## API
 
@@ -135,4 +136,15 @@ http://95.87.154.208:8888/api/graph/data%20mining
 #### Result
 ```
 {"graph": {"nodes": [{"name": "Zevnik Andrej", "degree": 1, "color": "", "science": "", "y": 28, "x": 35, "id": "21193"}, {"name": "Welzer Dru\u017eovec Tatjana", "degree": 1, "color": "I", "science": "Interdisciplinary research", "y": 62, "x": 85, "id": "5907"}, {"name": "Brumen Bo\u0161tjan", "degree": 1, "color": "T", "science": "Engineering sciences and technologies", "y": 24, "x": 82, "id": "10952"}, {"name": "Mladeni\u0107 Dunja", "degree": 3, "color": "T", "science": "Engineering sciences and technologies", "y": 8, "x": 30, "id": "7778"}, {"name": "Podgorelec Vili", "degree": 1, "color": "T", "science": "Engineering sciences and technologies", "y": 85, "x": 91, "id": "9364"}, {"name": "Brank Janez", "degree": 2, "color": "T", "science": "Engineering sciences and technologies", "y": 60, "x": 11, "id": "15188"}, {"name": "\u0160krjanc Maja", "degree": 2, "color": "T", "science": "Engineering sciences and technologies", "y": 93, "x": 1, "id": "13263"}, {"name": "Robnik \u0160ikonja Marko", "degree": 4, "color": "T", "science": "Engineering sciences and technologies", "y": 3, "x": 69, "id": "8741"}, {"name": "Curk Toma\u017e", "degree": 2, "color": "T", "science": "Engineering sciences and technologies", "y": 96, "x": 6, "id": "16561"}, {"name": "Dem\u0161ar Janez", "degree": 5, "color": "T", "science": "Engineering sciences and technologies", "y": 39, "x": 71, "id": "9383"}, {"name": "Povalej Br\u017ean Petra", "degree": 1, "color": "T", "science": "Engineering sciences and technologies", "y": 93, "x": 62, "id": "15449"}, {"name": "Zrimec Tatjana", "degree": 4, "color": "T", "science": "Engineering sciences and technologies", "y": 68, "x": 3, "id": "5163"}, {"name": "Vidmar Gaj", "degree": 1, "color": "T", "science": "Engineering sciences and technologies", "y": 63, "x": 77, "id": "10115"}, {"name": "Hristovski Dimitar", "degree": 1, "color": "M", "science": "Medical sciences", "y": 41, "x": 92, "id": "7344"}, {"name": "Zupan Bla\u017e", "degree": 6, "color": "T", "science": "Engineering sciences and technologies", "y": 69, "x": 41, "id": "7764"}, {"name": "Kukar Matja\u017e", "degree": 1, "color": "T", "science": "Engineering sciences and technologies", "y": 99, "x": 90, "id": "8453"}, {"name": "D\u017eeroski Sa\u0161o", "degree": 5, "color": "T", "science": "Engineering sciences and technologies", "y": 54, "x": 35, "id": "7251"}, {"name": "Zav\u0161ek Simon", "degree": 1, "color": "N", "science": "Natural sciences and mathematics", "y": 34, "x": 55, "id": "6385"}], "edges": [{"rsrid1": "5907", "rsrid2": "10952"}, {"rsrid1": "7778", "rsrid2": "15188"}, {"rsrid1": "7778", "rsrid2": "13263"}, {"rsrid1": "7778", "rsrid2": "7251"}, {"rsrid1": "15188", "rsrid2": "13263"}, {"rsrid1": "8741", "rsrid2": "9383"}, {"rsrid1": "8741", "rsrid2": "5163"}, {"rsrid1": "8741", "rsrid2": "7764"}, {"rsrid1": "8741", "rsrid2": "7251"}, {"rsrid1": "16561", "rsrid2": "9383"}, {"rsrid1": "16561", "rsrid2": "7764"}, {"rsrid1": "9383", "rsrid2": "5163"}, {"rsrid1": "9383", "rsrid2": "7764"}, {"rsrid1": "9383", "rsrid2": "7251"}, {"rsrid1": "5163", "rsrid2": "7764"}, {"rsrid1": "5163", "rsrid2": "7251"}, {"rsrid1": "10115", "rsrid2": "7344"}, {"rsrid1": "7764", "rsrid2": "8453"}, {"rsrid1": "7764", "rsrid2": "7251"}]}}
+```
+
+### Project frequencies
+Get frequencies of projects over years
+#### Call
+``[GET] http://http://95.87.154.208:8888/api/prj/hist/<keyword>``
+#### Example
+http://95.87.154.208:8888/api/prj/hist/language
+#### Result
+```
+{"1995": 1, "1997": 15, "1996": 5, "1999": 5, "1998": 9, "2002": 0, "2003": 7, "2000": 2, "2001": 11, "2006": 1, "2007": 16, "2004": 22, "2005": 3, "2014": 10, "2008": 23, "2009": 11, "2011": 20, "2010": 12, "2013": 15, "2012": 2}
 ```
