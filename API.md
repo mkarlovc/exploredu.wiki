@@ -7,8 +7,8 @@ The demo of ExEdu: http://95.87.154.208:8888
 * [Researchers search by keywords](#researchers-search-by-keywords)
 * [Projects search by keywords](#projects-search-by-keywords)
 * [Organizations search by keywords](#organizations-search-by-keywords)
-* [Videolectures search by keywords](#projects-search-by-keywords)
-* [Joint researchers, projects and videolectures search by keywords](#joint-researchers,-projects-and-videolectures-search-by-keyword)
+* [Videos search by keywords](#projects-search-by-keywords)
+* [Joint researchers, projects and videos search by keywords](#joint-researchers,-projects-and-videos-search-by-keyword)
 * [Researchers-keywords-search](#researchers-keywords-search)
 * [Keywords-autocomplete](#keywords-autocomplete)
 * [Keywords-related-by-researchers](#keywords-related-by-researchers)
@@ -51,8 +51,8 @@ http://95.87.154.208:8888/api/org/chemistry
 [{"city": "Ljubljana", "name": "Center of excellence for integrated approaches in chemistry and biology of proteins, Ljubljana", "science": "Natural sciences and mathematics"}, {"city": "Ljubljana", "name": "National Institute of Chemistry", "science": "Natural sciences and mathematics"}, {"city": "Ljubljana", "name": "University of Ljubljana, Faculty of Chemistry and Chemical Technology", "science": "Natural sciences and mathematics"}, {"city": "Maribor", "name": "University of Maribor, Faculty of Chemistry and Chemical Engineering", "science": "Natural sciences and mathematics"}]
 ```
 
-### Videolectures search by keywords
-Get videolectures indexed by descriptions.
+### Videos search by keywords
+Get videos indexed by descriptions.
 #### Call
 ``[GET] http://http://95.87.154.208:8888/api/lec/<keyword>``
 #### Example
