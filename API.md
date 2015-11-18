@@ -17,6 +17,8 @@ The demo of ExEdu: http://95.87.154.208:8888
 * [SIO Educational Material](#sio-educationa-material)
 * [Collaboration network](#collaboration-network)
 * [Project frequencies](#project-frequencies)
+* [Get All Legislation](#get-all-legislation)
+* [Get Legislation](#get-legislation)
 
 ## API
 
@@ -147,4 +149,22 @@ http://95.87.154.208:8888/api/prj/hist/language
 #### Result
 ```
 {"1995": 1, "1997": 15, "1996": 5, "1999": 5, "1998": 9, "2002": 0, "2003": 7, "2000": 2, "2001": 11, "2006": 1, "2007": 16, "2004": 22, "2005": 3, "2014": 10, "2008": 23, "2009": 11, "2011": 20, "2010": 12, "2013": 15, "2012": 2}
+```
+### Get All Legislation
+Get all legislation
+#### Call
+``[GET] http://http://95.87.154.208:8888/api/zakoni/all``
+#### Example
+http://95.87.154.208:8888/api/zakoni/all
+#### Result
+```
+```
+### Get Legislation
+Get top N latest legislation
+#### Call
+``[GET] http://http://95.87.154.208:8888/api/zakoni/<num>``
+#### Example
+http://95.87.154.208:8888/api/zakoni/5
+#### Result
+```
 ```
