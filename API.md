@@ -136,13 +136,13 @@ Get news educational material from SIO searched by different fields
 #### Call
 ``[GET] http://exploredu.ijs.si/api/sio/adv/<search_json>``
 #### Example
-http://exploredu.ijs.si/api/sio/adv/{"grade":"4", "text":"biology"}
+http://exploredu.ijs.si/api/sio/adv/{"grade":"4", "text":"biology", "name":"chemistry", "level":"gimnazija"}
 #### Result
 ```
 [{"grade": "4", "level": "gimnazija", "link": "http://skupnost.sio.si/egradiva/seznam_projektov/pages/gimnazija/biologija_gim/biologija4l.htm", "name": "biology", "subject": "biologija_gim"}, {"grade": "4", "level": "gimnazija", "link": "http://skupnost.sio.si/egradiva/seznam_projektov/pages/gimnazija/kemija/kemija4l.htm", "name": "chemistry", "subject": "kemija"}, {"grade": "4", "level": "gimnazija", "link": "http://skupnost.sio.si/egradiva/seznam_projektov/pages/gimnazija/fizika/fizika4l.htm", "name": "physics", "subject": "fizika"}]
 ```
 
-Get SIO uniq categories
+### Get SIO uniq categories
 #### Call
 ``[GET] http://exploredu.ijs.si/api/sio/categories``
 #### Example
@@ -151,6 +151,7 @@ http://exploredu.ijs.si/api/sio/categories
 ```
 {"grades": ["-1", "1", "3", "2", "5", "4", "7", "6", "9", "8"], "levels": ["gimnazija", "strokovne", "osnovnasola", "poklicna", "visjesolska", "vrtec"], "names": ["natural science", "art", "history", "russian", "society", "engineering", "sport", "technology", "culture and religion", "geography", "sociology", "film and media", "business communication", "music", "economy", "german language", "math", "carpentry", "householding", "biology", "theatre", "nature", "entrepreneurship", "craft", "electro engineering", "informatics", "law", "farming", "textile processing", "slovene language", "english language", "slovenian language", "machinery", "medical care", "computer science", "chemistry", "physics", "hairdressing"]}
 ```
+
 ### Collaboration Network
 Get graph of researcher collaboration based on research projects
 #### Call
